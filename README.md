@@ -22,6 +22,8 @@ A collection of awesome Jekyll editors
 
 - **Netlify CMS** ★9,246  (github: [netlify/netlify-cms](https://github.com/netlify/netlify-cms)) -- a content management system (CMS) for static site generators
 
+- **Pages CMS** ★4,388 (web: [pagescms.org](https://pagescms.org/jekyll-cms/), github: [hunvreus/pagescms](https://github.com/hunvreus/pagescms)) -- a browser editor for Jekyll posts, front matter and images stored in GitHub
+
 - **Prose** ★4,225 (web: [prose.io](http://prose.io), github: [prose/prose](https://github.com/prose/prose)) -- a content editor for GitHub designed for managing (web)sites
 
 - **Jekyll Admin** ★2,058  (github: [jekyll/jekyll-admin](https://github.com/jekyll/jekyll-admin)) by Ben Balter, Mert Kahyaoğlu et al -- a jekyll plugin offering a classic CMS-style "visual" editor in your browser to write posts and manage jekyll sites
